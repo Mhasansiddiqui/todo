@@ -6,7 +6,7 @@ export default function HeroBanner({ children }) {
             </div>
 
             <img
-                src="/icons/heroart.svg"
+                src={`${import.meta.env.BASE_URL}icons/heroart.svg`}
                 alt=""
                 aria-hidden="true"
                 className="pointer-events-none absolute right-2 bottom-0 hidden h-full w-auto sm:block"

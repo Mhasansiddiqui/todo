@@ -25,19 +25,19 @@ export default function DashboardPage() {
                 <section className="grid grid-cols-1 gap-4 sm:grid-cols-3">
                     <StatCard
                         variant="blue"
-                        icon={<img src="/icons/list.svg" alt="" className="h-5 w-5" />}
+                        icon={<img src={`${import.meta.env.BASE_URL}icons/list.svg`} alt="" className="h-5 w-5" />}
                         label="Total tasks"
                         value={5}
                     />
                     <StatCard
                         variant="amber"
-                        icon={<img src="/icons/clock.svg" alt="" className="h-5 w-5" />}
+                        icon={<img src={`${import.meta.env.BASE_URL}icons/clock.svg`} alt="" className="h-5 w-5" />}
                         label="Active tasks"
                         value={3}
                     />
                     <StatCard
                         variant="green"
-                        icon={<img src="/icons/done.svg" alt="" className="h-5 w-5" />}
+                        icon={<img src={`${import.meta.env.BASE_URL}icons/done.svg`} alt="" className="h-5 w-5" />}
                         label="Completed"
                         value={2}
                     />

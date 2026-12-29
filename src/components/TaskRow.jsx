@@ -21,7 +21,7 @@ export default function TaskRow({ title, priority, dueDate, completed = false })
             <td className="w-10 py-4 pl-6 pr-2">
                 {completed ? (
                     <span className="flex h-5 w-5 items-center justify-center rounded-md bg-[#1f7a5a]">
-                        <img src="/icons/check.svg" alt="" className="h-3.5 w-3.5 brightness-0 invert" />
+                        <img src={`${import.meta.env.BASE_URL}icons/check.svg`} alt="" className="h-3.5 w-3.5 brightness-0 invert" />
                     </span>
                 ) : (
                     <span className="block h-5 w-5 rounded-md border border-slate-300 bg-white" />
@@ -48,7 +48,7 @@ export default function TaskRow({ title, priority, dueDate, completed = false })
 
             <td className="py-4 pr-4">
                 <span className="inline-flex items-center gap-1.5 text-sm text-slate-500">
-                    <img src="/icons/calendar.svg" alt="" className="h-4 w-4 opacity-70" />
+                    <img src={`${import.meta.env.BASE_URL}icons/calendar.svg`} alt="" className="h-4 w-4 opacity-70" />
                     {dueDate}
                 </span>
             </td>
@@ -56,10 +56,10 @@ export default function TaskRow({ title, priority, dueDate, completed = false })
             <td className="py-4 pr-6 text-right">
                 <div className="inline-flex items-center gap-3">
                     <button type="button" aria-label="Edit task" className="opacity-65 hover:opacity-100">
-                        <img src="/icons/edit.svg" alt="" className="h-4 w-4" />
+                        <img src={`${import.meta.env.BASE_URL}icons/edit.svg`} alt="" className="h-4 w-4" />
                     </button>
                     <button type="button" aria-label="Delete task" className="opacity-65 hover:opacity-100">
-                        <img src="/icons/trash.svg" alt="" className="h-4 w-4" />
+                        <img src={`${import.meta.env.BASE_URL}icons/trash.svg`} alt="" className="h-4 w-4" />
                     </button>
                 </div>
             </td>
